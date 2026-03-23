@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatGPT Usage Card</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="card" id="card">
+      <header class="card__header drag-region">
+        <div>
+          <p class="eyebrow">Desktop card</p>
+          <h1>ChatGPT Usage</h1>
+        </div>
+        <div class="header-actions no-drag">
+          <button id="refreshBtn" title="Refresh">↻</button>
+        </div>
+      </header>
+
+      <section id="status" class="status muted">Loading usage…</section>
+      <section id="rows" class="rows"></section>
+
+      <footer class="card__footer no-drag">
+        <div class="footer-left">
+          <button id="loginBtn" class="ghost">Open login</button>
+          <button id="pageBtn" class="ghost">Open page</button>
+        </div>
+      </footer>
+    </main>
+
+    <template id="rowTemplate">
+      <article class="usage-row">
+        <div class="usage-row__top">
+          <div>
+            <div class="usage-row__label"></div>
+            <div class="usage-row__detail muted"></div>
+          </div>
+          <div class="usage-row__value"></div>
+        </div>
+        <div class="bar"><div class="bar__fill"></div></div>
+      </article>
+    </template>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "chatgpt-usage-card",
+  "productName": "ChatGPT Usage Card",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Practical macOS utility window for ChatGPT Codex usage limits",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "chatgpt",
+    "codex",
+    "usage",
+    "electron",
+    "macos"
+  ],
+  "author": "Terique",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12"
+  }
+}
