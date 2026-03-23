@@ -41,11 +41,14 @@ npm start
 1. Launch the app.
 2. Click **Open login**.
 3. Sign in to ChatGPT in the app window.
-4. Click refresh if needed.
+4. If your passkey does not work in that embedded login flow, use your regular account password instead.
+5. After login completes, click the **Refresh** button to pull in the usage bars.
 
 ## Notes
 
 - This uses the app's own authenticated session, not Safari.
+- In testing, Google auth worked more reliably with the actual account password than with a passkey inside the app login window.
+- After logging in, you may need to press **Refresh** once before the bars appear.
 - It depends on the current ChatGPT usage page text structure.
 - If OpenAI changes the page, the parser may need an update.
 - This is not affiliated with OpenAI.
